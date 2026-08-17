@@ -1,18 +1,17 @@
 # 使い方
-'''
-docker compose up
-'''
-でdockerを起動する
-'''
-git add "ファイル名"
-'''
-でファイルを追加する
-'''
-dit commit -m "コミット名"
-'''
-でコミットできる
-'''
-git log --stat
-'''
-でコミットしたメッセージの履歴を確認できる
 
+## Gitのインストール
+```
+sudo yum install git -y
+```
+
+## デフォルトのブランチ名の設定
+```
+git config --global init.defaultBranch main
+```
+
+## 名前とメールアドレスの設定
+```
+git config --global user.name "お名前 ほげ太郎"
+git config --global user.email "kokoni-mail-address-iretene@example.com"
+```
